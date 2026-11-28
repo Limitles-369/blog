@@ -612,12 +612,32 @@
         "web-performance"
       ],
       "category": "uncategorized",
-      "state": "open",
+      "state": "merged",
       "branch": "bot/post-building-local-multimodal-pipelines-20261024-c86a7575",
+      "prNumber": 39,
       "runId": "20261024-c86a7575",
       "createdAt": "2026-10-24T18:58:33.123Z",
-      "updatedAt": "2026-10-24T18:59:45.719Z",
-      "prNumber": 39
+      "updatedAt": "2026-11-28T22:35:29.751Z",
+      "publishedAt": "2026-11-28T16:08:02Z"
+    },
+    {
+      "slug": "mastering-next-after-nextjs-15",
+      "title": "Mastering next/after in Next.js 15",
+      "dedupText": "Mastering next/after in Next.js 15\nLearn how to use the next/after API in Next.js 15 to handle background tasks and non-blocking side effects safely without external queues.\njavascript, software-architecture, typescript, web-performance",
+      "textHash": "97d0604d2f7ec7ad56d6d5ed5198b6317ad42e00c404f510322f678c9b682b1a",
+      "tags": [
+        "typescript",
+        "javascript",
+        "web-performance",
+        "software-architecture"
+      ],
+      "category": "uncategorized",
+      "state": "open",
+      "branch": "bot/post-mastering-next-after-nextjs-15-20261128-3d3513cc",
+      "runId": "20261128-3d3513cc",
+      "createdAt": "2026-11-28T22:35:29.751Z",
+      "updatedAt": "2026-11-28T22:36:23.062Z",
+      "prNumber": 40
     }
   ]
 }
