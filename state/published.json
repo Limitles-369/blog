@@ -632,12 +632,13 @@
         "software-architecture"
       ],
       "category": "uncategorized",
-      "state": "open",
+      "state": "merged",
       "branch": "bot/post-mastering-next-after-nextjs-15-20261128-3d3513cc",
+      "prNumber": 40,
       "runId": "20261128-3d3513cc",
       "createdAt": "2026-11-28T22:35:29.751Z",
-      "updatedAt": "2026-11-28T22:36:23.062Z",
-      "prNumber": 40
+      "updatedAt": "2026-12-05T22:48:27.538Z",
+      "publishedAt": "2026-12-05T14:28:30Z"
     }
   ]
 }
