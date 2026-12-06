@@ -154,26 +154,6 @@
       "attempts": 0
     },
     {
-      "id": "20260809-8ff530f7-2",
-      "title": "Auditing Your Kubernetes Manifests for 1.32 Deprecations",
-      "angle": "Provide a checklist for identifying and replacing legacy API versions in CI/CD pipelines before the Kubernetes 1.32 transition.",
-      "dedupText": "Auditing Your Kubernetes Manifests for 1.32 Deprecations\nProvide a checklist for identifying and replacing legacy API versions in CI/CD pipelines before the Kubernetes 1.32 transition.\nCI/CD, DevOps, Infrastructure, Kubernetes",
-      "textHash": "6ece6015cb16859a46a11b5265bc1bef7eaf069b5f50d211459db5cb2dbd316a",
-      "tags": [
-        "Kubernetes",
-        "DevOps",
-        "CI/CD",
-        "Infrastructure"
-      ],
-      "category": "uncategorized",
-      "sourceNames": [],
-      "score": 85,
-      "priority": 50,
-      "sources": [],
-      "discoveredAt": "2026-08-09T21:08:02.225Z",
-      "attempts": 0
-    },
-    {
       "id": "20260809-8ff530f7-3",
       "title": "Optimizing TLS 1.3 Handshakes with OpenSSL 3.4.0",
       "angle": "Explain the performance benefits of the new 'Key Update' mechanism in OpenSSL 3.4.0 and why it matters for high-security systems.",

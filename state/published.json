@@ -639,6 +639,23 @@
       "createdAt": "2026-11-28T22:35:29.751Z",
       "updatedAt": "2026-12-05T22:48:27.538Z",
       "publishedAt": "2026-12-05T14:28:30Z"
+    },
+    {
+      "slug": "auditing-kubernetes-manifests-for-132-deprecations",
+      "title": "Auditing Kubernetes Manifests for 1.32 Deprecations",
+      "dedupText": "Auditing Kubernetes Manifests for 1.32 Deprecations\nLearn how to audit your Kubernetes manifests for version 1.32 API deprecations, locate legacy endpoints in your repository, and prevent upgrade outages.\nrefactoring, software-architecture",
+      "textHash": "4ff564586791d42a4f2aac527b295e1f1166691454fc2fe12fb7f5a8df64c797",
+      "tags": [
+        "software-architecture",
+        "refactoring"
+      ],
+      "category": "uncategorized",
+      "state": "open",
+      "branch": "bot/post-auditing-kubernetes-manifests-for-132-deprecations-20261206-b75e7842",
+      "runId": "20261206-b75e7842",
+      "createdAt": "2026-12-06T13:54:01.945Z",
+      "updatedAt": "2026-12-06T13:54:56.748Z",
+      "prNumber": 41
     }
   ]
 }
