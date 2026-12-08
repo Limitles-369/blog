@@ -232,25 +232,6 @@
       "attempts": 0
     },
     {
-      "id": "20260809-30025988-0",
-      "title": "Moving Beyond In-Memory State: Persistent Agent Memory with LangGraph",
-      "angle": "Argue that serverless AI agents require external state stores like SQLite or Postgres to maintain thread memory, moving away from fragile in-memory patterns.",
-      "dedupText": "Moving Beyond In-Memory State: Persistent Agent Memory with LangGraph\nArgue that serverless AI agents require external state stores like SQLite or Postgres to maintain thread memory, moving away from fragile in-memory patterns.\nAI Engineering, Architecture, LangGraph",
-      "textHash": "197358dce9745597e91247bff48cf649035de36c73303b3ca46742ef9aed761b",
-      "tags": [
-        "AI Engineering",
-        "LangGraph",
-        "Architecture"
-      ],
-      "category": "uncategorized",
-      "sourceNames": [],
-      "score": 85,
-      "priority": 50,
-      "sources": [],
-      "discoveredAt": "2026-08-09T21:36:22.714Z",
-      "attempts": 0
-    },
-    {
       "id": "20260809-30025988-1",
       "title": "PostgreSQL 17.1: Why This Security Patch Is Non-Optional",
       "angle": "Explain the mechanics of CVE-2024-10979 and why self-hosted PostgreSQL instances require immediate patching to prevent privilege escalation.",

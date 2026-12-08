@@ -650,12 +650,31 @@
         "refactoring"
       ],
       "category": "uncategorized",
-      "state": "open",
+      "state": "merged",
       "branch": "bot/post-auditing-kubernetes-manifests-for-132-deprecations-20261206-b75e7842",
+      "prNumber": 41,
       "runId": "20261206-b75e7842",
       "createdAt": "2026-12-06T13:54:01.945Z",
-      "updatedAt": "2026-12-06T13:54:56.748Z",
-      "prNumber": 41
+      "updatedAt": "2026-12-08T05:24:05.626Z",
+      "publishedAt": "2026-12-07T16:54:14Z"
+    },
+    {
+      "slug": "persistent-agent-memory-langgraph",
+      "title": "Persistent Agent Memory with LangGraph",
+      "dedupText": "Persistent Agent Memory with LangGraph\nLearn how to move AI agent memory from fragile in-memory storage to robust persistent databases like SQLite and Postgres using LangGraph checkpointers.\njavascript, software-architecture, typescript",
+      "textHash": "99a4433d2bf858652cec95ed7f7d88ecb15cc2ea45bcdb2c176da44b693423a3",
+      "tags": [
+        "software-architecture",
+        "javascript",
+        "typescript"
+      ],
+      "category": "uncategorized",
+      "state": "open",
+      "branch": "bot/post-persistent-agent-memory-langgraph-20261208-74cc1335",
+      "runId": "20261208-74cc1335",
+      "createdAt": "2026-12-08T05:24:05.626Z",
+      "updatedAt": "2026-12-08T05:25:21.661Z",
+      "prNumber": 42
     }
   ]
 }
