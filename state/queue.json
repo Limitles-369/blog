@@ -350,26 +350,6 @@
       "attempts": 0
     },
     {
-      "id": "20260810-803681f6-0",
-      "title": "Saying Goodbye to tailwind.config.js: Embracing Tailwind v4’s CSS-First Configuration",
-      "angle": "Explain how Tailwind v4.0 replaces JavaScript-based configuration with native CSS @theme directives, simplifying design token management and removing configuration friction.",
-      "dedupText": "Saying Goodbye to tailwind.config.js: Embracing Tailwind v4’s CSS-First Configuration\nExplain how Tailwind v4.0 replaces JavaScript-based configuration with native CSS @theme directives, simplifying design token management and removing configuration friction.\nCSS, Frontend Development, Tailwind CSS, Web Design",
-      "textHash": "d6ae0a339991b4bd71a549bbb2adc29fe1abe85f253f24b314f2bd034923e446",
-      "tags": [
-        "Tailwind CSS",
-        "CSS",
-        "Frontend Development",
-        "Web Design"
-      ],
-      "category": "uncategorized",
-      "sourceNames": [],
-      "score": 85,
-      "priority": 50,
-      "sources": [],
-      "discoveredAt": "2026-08-10T10:40:32.354Z",
-      "attempts": 0
-    },
-    {
       "id": "20260810-803681f6-2",
       "title": "Reducing Type Assertions: Return Type Preservation in TypeScript 5.8 Conditional Types",
       "angle": "Explain how TypeScript 5.8 Beta improves type inference for returned conditional expressions, eliminating the need for developers to write redundant 'as' type assertions.",

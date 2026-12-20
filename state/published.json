@@ -669,12 +669,31 @@
         "typescript"
       ],
       "category": "uncategorized",
-      "state": "open",
+      "state": "merged",
       "branch": "bot/post-persistent-agent-memory-langgraph-20261208-74cc1335",
+      "prNumber": 42,
       "runId": "20261208-74cc1335",
       "createdAt": "2026-12-08T05:24:05.626Z",
-      "updatedAt": "2026-12-08T05:25:21.661Z",
-      "prNumber": 42
+      "updatedAt": "2026-12-20T20:17:02.058Z",
+      "publishedAt": "2026-12-20T16:07:03Z"
+    },
+    {
+      "slug": "saying-goodbye-tailwind-config-js-tailwind-v4",
+      "title": "Saying Goodbye to tailwind.config.js: Tailwind v4",
+      "dedupText": "Saying Goodbye to tailwind.config.js: Tailwind v4\nDiscover how Tailwind v4 eliminates JavaScript configuration files in favor of a CSS-first approach using native design tokens and the @theme directive.\nrefactoring, software-architecture, web-performance",
+      "textHash": "6194da6ebae8bc58c887a40394dfa8e2113d5ca43db7d5ff937559a5ad592242",
+      "tags": [
+        "refactoring",
+        "software-architecture",
+        "web-performance"
+      ],
+      "category": "uncategorized",
+      "state": "open",
+      "branch": "bot/post-saying-goodbye-tailwind-config-js-tailwind-v4-20261220-05f66f07",
+      "runId": "20261220-05f66f07",
+      "createdAt": "2026-12-20T20:17:02.058Z",
+      "updatedAt": "2026-12-20T20:17:56.163Z",
+      "prNumber": 43
     }
   ]
 }
