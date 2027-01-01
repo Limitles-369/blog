@@ -708,12 +708,32 @@
         "software-architecture"
       ],
       "category": "uncategorized",
-      "state": "open",
+      "state": "merged",
       "branch": "bot/post-nestjs-grpc-bun-http2-20261230-6ee1134f",
+      "prNumber": 44,
       "runId": "20261230-6ee1134f",
       "createdAt": "2026-12-30T12:13:05.845Z",
-      "updatedAt": "2026-12-30T12:14:03.780Z",
-      "prNumber": 44
+      "updatedAt": "2027-01-01T22:26:24.098Z",
+      "publishedAt": "2027-01-01T22:08:57Z"
+    },
+    {
+      "slug": "migrating-deno-2-practical-guide",
+      "title": "Migrating to Deno 2.0: A Pragmatic Guide",
+      "dedupText": "Migrating to Deno 2.0: A Pragmatic Guide\nLearn practical, incremental strategies for migrating your Node.js and npm projects to Deno 2.0 without risky rewrites or breaking workflows.\njavascript, refactoring, software-architecture, typescript",
+      "textHash": "d6005e1b268a65cba02681b433da932cdda7afa40f2c6b5f1b28607b2e3b0e99",
+      "tags": [
+        "typescript",
+        "javascript",
+        "refactoring",
+        "software-architecture"
+      ],
+      "category": "uncategorized",
+      "state": "open",
+      "branch": "bot/post-migrating-deno-2-practical-guide-20270101-81e7ec14",
+      "runId": "20270101-81e7ec14",
+      "createdAt": "2027-01-01T22:26:24.098Z",
+      "updatedAt": "2027-01-01T22:27:19.475Z",
+      "prNumber": 45
     }
   ]
 }

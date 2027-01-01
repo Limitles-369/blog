@@ -1,10 +1,10 @@
 {
   "version": 1,
-  "lastPublishedDay": "2026-12-30",
-  "lastPublishedAt": "2026-12-30T12:13:05.845Z",
-  "idleRuns": 4,
-  "lastPrOpenedAt": "2026-12-30T12:14:03.781Z",
+  "lastPublishedDay": "2027-01-01",
+  "lastPublishedAt": "2027-01-01T22:26:24.098Z",
+  "idleRuns": 0,
+  "lastPrOpenedAt": "2027-01-01T22:27:19.476Z",
   "usageDay": "2027-01-01",
-  "requestCount": 0,
-  "tokenCount": 0
+  "requestCount": 4,
+  "tokenCount": 8437
 }

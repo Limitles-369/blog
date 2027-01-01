@@ -567,25 +567,6 @@
       "attempts": 0
     },
     {
-      "id": "20260811-94854ba8-3",
-      "title": "Deno 2.0: Pragmatic Migration Strategies for Node.js and npm Projects",
-      "angle": "Explain how Deno 2.0's complete backward compatibility with package.json, node_modules, and Node.js global APIs allows teams to migrate existing projects to Deno without rewriting code.",
-      "dedupText": "Deno 2.0: Pragmatic Migration Strategies for Node.js and npm Projects\nExplain how Deno 2.0's complete backward compatibility with package.json, node_modules, and Node.js global APIs allows teams to migrate existing projects to Deno without rewriting code.\nDeno 2.0, Migration, Node.js",
-      "textHash": "9d6f971744275c64c3665deaaeed7ad3d2b5444b14fc1d79cd058df4b580bad9",
-      "tags": [
-        "Deno 2.0",
-        "Node.js",
-        "Migration"
-      ],
-      "category": "uncategorized",
-      "sourceNames": [],
-      "score": 85,
-      "priority": 50,
-      "sources": [],
-      "discoveredAt": "2026-08-11T17:16:25.669Z",
-      "attempts": 0
-    },
-    {
       "id": "20260811-94854ba8-4",
       "title": "Managing Monorepos in Deno 2.0: Leveraging First-Class Workspaces",
       "angle": "Explain how to configure and manage multi-package monorepos using Deno 2.0's new native workspace support, bypassing the need for external monorepo tooling.",
